@@ -1,0 +1,35 @@
+.my-sticky-header-table {
+  .q-table {
+    thead {
+      position: sticky;
+      top: 0;
+      //background: #ddd;
+      z-index: 10;
+    }
+  }
+}
+
+.my-sticky-last-column-table {
+  .q-table {
+    tbody {
+      tr {
+        td:last-child {
+          position: sticky;
+          right: 0;
+          z-index: 1;
+          background: #182335FF;
+          border-left: 1px solid rgba(255, 255, 255, 0.1);
+        }
+      }
+    }
+  }
+}
+
+// Notification
+.Notivue__content-title {
+  margin: 0 0 !important;
+}
+
+.Notivue__content-message {
+  display: none !important;
+}
